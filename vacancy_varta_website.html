@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vacancy Varta - Government and private job updates, results, admit cards and education news.">
+<title>Vacancy Varta | Jobs & Education Updates</title>
+<style>
+:root{--navy:#142b4a;--blue:#1769aa;--gold:#f4b942;--ink:#202b3c;--muted:#65748a;--bg:#f4f7fb;--line:#e4eaf2;--white:#fff;--green:#17845d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+.top{background:#0d1e35;color:#dbe7f5;font-size:13px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:23px;color:var(--navy)}
+.logo{width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:21px}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.6px}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:700;color:#34445b}
+nav a:hover{color:var(--blue)}.menu{display:none;border:0;background:var(--navy);color:white;padding:9px 12px;border-radius:8px;font-size:18px}
+.hero{background:linear-gradient(120deg,#122a49,#1d5687);color:white;padding:52px 0 45px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:30px;align-items:center}
+.eyebrow{display:inline-block;background:#ffffff1c;color:#ffda83;border:1px solid #ffffff35;border-radius:30px;padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:.5px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:17px 0 13px;letter-spacing:-1px}
+.hero p{color:#d7e4f3;max-width:620px;margin:0 0 23px}
+.search{display:flex;background:white;padding:6px;border-radius:12px;max-width:620px;box-shadow:0 12px 28px #07182c44}
+.search input{flex:1;min-width:0;border:0;outline:0;padding:12px;font-size:15px;color:var(--ink)}
+.search button,.btn{border:0;background:var(--gold);color:#182b43;font-weight:800;border-radius:9px;padding:12px 18px;cursor:pointer}
+.hero-note{background:#ffffff12;border:1px solid #ffffff30;border-radius:18px;padding:23px}
+.hero-note strong{font-size:30px;display:block;color:var(--gold)}
+.hero-note span{font-size:14px;color:#d9e5f2}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.stat{background:#ffffff12;border-radius:10px;padding:12px;text-align:center}.stat b{display:block;font-size:19px;color:white}.stat small{color:#c9d8e8}
+main{padding:34px 0 55px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:17px}
+h2{margin:0;color:var(--navy);font-size:25px}.sub{margin:4px 0 0;color:var(--muted);font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0 20px}
+.filter{border:1px solid var(--line);background:white;color:#45546a;padding:8px 14px;border-radius:30px;font-weight:700;font-size:13px;cursor:pointer}
+.filter.active,.filter:hover{background:var(--navy);color:white;border-color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:white;border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 4px 15px #132b4a08;display:flex;flex-direction:column;min-height:255px}
+.card-top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.tag{font-size:11px;font-weight:800;color:var(--blue);background:#eaf3fb;padding:5px 9px;border-radius:20px}
+.status{font-size:11px;font-weight:800;color:var(--green)}
+.card h3{font-size:18px;line-height:1.3;color:var(--navy);margin:15px 0 8px}
+.card p{font-size:13px;color:var(--muted);margin:0 0 12px}
+.meta{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}.meta span{font-size:12px;color:#4c5b70;background:#f3f6fa;padding:5px 8px;border-radius:6px}
+.card-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid #edf1f6}
+.card-bottom small{color:var(--muted);font-size:11px}.details{font-size:13px;color:var(--blue);font-weight:800}
+.notice{background:#fff8e8;border:1px solid #f3dfb1;border-radius:12px;padding:15px 17px;color:#6d5420;font-size:13px;margin:22px 0 36px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:17px 0 38px}
+.quick a{background:white;border:1px solid var(--line);border-radius:12px;padding:17px;text-align:center;font-weight:800;color:var(--navy);font-size:14px}
+.quick a span{display:block;font-size:23px;margin-bottom:5px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}
+.panel p{color:var(--muted);font-size:14px;margin-bottom:0}
+footer{background:#0d1e35;color:#d7e2ef;padding:30px 0}
+.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p{font-size:13px;color:#aebed0;max-width:600px;margin:7px 0}
+footer a{color:#ffcf70}.copyright{border-top:1px solid #ffffff20;margin-top:22px;padding-top:15px;color:#9eb0c4;font-size:12px}
+.empty{display:none;background:white;padding:30px;text-align:center;border-radius:12px;color:var(--muted);grid-column:1/-1}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-note{max-width:520px}.cards{grid-template-columns:repeat(2,1fr)}nav{gap:13px}}
+@media(max-width:620px){.nav{min-height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:white;padding:15px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.brand{font-size:20px}.hero{padding:38px 0}.hero-note{display:none}.cards{grid-template-columns:1fr}.quick{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.search button{padding:11px 12px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Latest Jobs • Results • Admit Cards • Education Updates</span><span>Hindi + English Updates</span></div></div>
+<header>
+  <div class="wrap nav" id="nav">
+    <a class="brand" href="#"><span class="logo">V</span><span>Vacancy Varta<small>YOUR UPDATE. YOUR OPPORTUNITY.</small></span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#jobs">Latest Jobs</a><a href="#categories">Categories</a><a href="#about">About</a>
+    </nav>
+    <button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  </div>
+</header>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">WELCOME TO VACANCY VARTA</span>
+   <h1>Find your next<br><span style="color:#ffcf70">opportunity.</span></h1>
+   <p>सरकारी नौकरी, प्राइवेट जॉब, रिजल्ट और एडमिट कार्ड की जानकारी — आसान भाषा में, एक ही जगह।</p>
+   <div class="search"><input id="searchInput" type="search" placeholder="Search jobs, departments or qualifications..." aria-label="Search updates"><button onclick="filterCards()">Search</button></div>
+  </div>
+  <div class="hero-note"><strong>Stay informed.</strong><span>Clear updates to help you understand opportunities, eligibility and application steps.</span>
+   <div class="stats"><div class="stat"><b>Jobs</b><small>Updates</small></div><div class="stat"><b>Results</b><small>Alerts</small></div><div class="stat"><b>Guides</b><small>Resources</small></div></div>
+  </div>
+ </div>
+</section>
+<main class="wrap">
+ <section id="jobs">
+  <div class="section-head"><div><h2>Latest Updates</h2><p class="sub">नवीनतम भर्ती और शिक्षा संबंधी अपडेट</p></div><span class="sub">Demo listings — verify before applying</span></div>
+  <div class="filters" id="categories">
+   <button class="filter active" data-filter="all">All Updates</button>
+   <button class="filter" data-filter="government">Government Jobs</button>
+   <button class="filter" data-filter="private">Private Jobs</button>
+   <button class="filter" data-filter="results">Results</button>
+   <button class="filter" data-filter="admit">Admit Cards</button>
+  </div>
+  <div class="cards" id="cards">
+   <article class="card" data-category="government" data-search="national commission women ncw recruitment legal assistant research assistant deputation">
+    <div class="card-top"><span class="tag">Government Job</span><span class="status">Check notice</span></div>
+    <h3>NCW Recruitment 2026</h3>
+    <p>National Commission for Women — deputation-based vacancies, as described in the supplied draft.</p>
+    <div class="meta"><span>21 reported posts</span><span>Max age: 56 years</span><span>Deputation</span></div>
+    <div class="card-bottom"><small>Draft listing • Dec 2026</small><a class="details" href="#ncw-note">Read details →</a></div>
+   </article>
+   <article class="card" data-category="government" data-search="government recruitment notification central state jobs">
+    <div class="card-top"><span class="tag">Government Job</span><span class="status">Sample</span></div>
+    <h3>Central & State Government Jobs</h3>
+    <p>Use this space to publish verified recruitment notices from central and state departments.</p>
+    <div class="meta"><span>Eligibility varies</span><span>Official notice required</span></div>
+    <div class="card-bottom"><small>Sample category</small><a class="details" href="#contact">Contact →</a></div>
+   </article>
+   <article class="card" data-category="private" data-search="private company jobs vacancies hiring">
+    <div class="card-top"><span class="tag">Private Jobs</span><span class="status">Sample</span></div>
+    <h3>Private Sector Opportunities</h3>
+    <p>Share company hiring updates, role descriptions, experience and application links.</p>
+    <div class="meta"><span>Freshers / Experienced</span><span>Company-wise</span></div>
+    <div class="card-bottom"><small>Sample category</small><a class="details" href="#contact">Contact →</a></div>
+   </article>
+   <article class="card" data-category="results" data-search="exam result merit list score card">
+    <div class="card-top"><span class="tag">Results</span><span class="status">Sample</span></div>
+    <h3>Exam Results & Merit Lists</h3>
+    <p>Publish result dates, scorecard instructions and official result portals.</p>
+    <div class="meta"><span>Board exams</span><span>Recruitment exams</span></div>
+    <div class="card-bottom"><small>Sample category</small><a class="details" href="#contact">Contact →</a></div>
+   </article>
+   <article class="card" data-category="admit" data-search="admit card hall ticket exam date">
+    <div class="card-top"><span class="tag">Admit Cards</span><span class="status">Sample</span></div>
+    <h3>Admit Cards & Exam Dates</h3>
+    <p>Keep candidates informed about hall tickets, exam schedules and instructions.</p>
+    <div class="meta"><span>Exam schedule</span><span>Download links</span></div>
+    <div class="card-bottom"><small>Sample category</small><a class="details" href="#contact">Contact →</a></div>
+   </article>
+   <div class="empty" id="empty">No matching updates found. Try another search.</div>
+  </div>
+ </section>
+ <div class="notice" id="ncw-note"><strong>Important:</strong> The NCW Recruitment 2026 card is a draft based only on the details supplied for this demo website. Confirm the advertisement, vacancy breakdown, dates, eligibility and application method on the official NCW website before publishing or applying. Official website: <a href="https://ncw.nic.in" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:bold">ncw.nic.in</a>.</div>
+ <section>
+  <h2>Explore Categories</h2><p class="sub">Find the update you need.</p>
+  <div class="quick">
+   <a href="#jobs" onclick="choose('government')"><span>🏛️</span>Government Jobs</a>
+   <a href="#jobs" onclick="choose('private')"><span>💼</span>Private Jobs</a>
+   <a href="#jobs" onclick="choose('results')"><span>📄</span>Results</a>
+   <a href="#jobs" onclick="choose('admit')"><span>🎫</span>Admit Cards</a>
+  </div>
+ </section>
+ <section class="about" id="about">
+  <div class="panel"><h2>About Vacancy Varta</h2><p>Vacancy Varta is a job and education update website concept. Its goal is to present notifications in simple Hindi and English, with key details such as eligibility, age limit, vacancies, salary and application steps.</p></div>
+  <div class="panel" id="contact"><h2>Contact / Follow</h2><p>Add your official email address, YouTube channel, Telegram group or social media links here before publishing. Do not publish personal contact details unless you want them public.</p><p><strong>Website owner:</strong> Vacancy Varta Team</p></div>
+ </section>
+</main>
+<footer><div class="wrap">
+ <div class="foot"><div><strong style="font-size:20px;color:white">Vacancy Varta</strong><p>Jobs and education updates in simple language. Always verify important details through the official notification and department website.</p></div><div><strong>Quick links</strong><p><a href="#jobs">Latest Updates</a><br><a href="#categories">Categories</a><br><a href="#about">About Us</a></p></div></div>
+ <div class="copyright">© 2026 Vacancy Varta. Demo website template. Not an official government website and not affiliated with any government department.</div>
+</div></footer>
+<script>
+let currentFilter='all';
+function choose(cat){currentFilter=cat;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===cat));filterCards();}
+function filterCards(){
+ const q=document.getElementById('searchInput').value.toLowerCase().trim();
+ let shown=0;
+ document.querySelectorAll('.card').forEach(card=>{
+  const categoryOK=currentFilter==='all'||card.dataset.category===currentFilter;
+  const searchOK=!q||(card.innerText+' '+card.dataset.search).toLowerCase().includes(q);
+  card.style.display=categoryOK&&searchOK?'flex':'none';
+  if(categoryOK&&searchOK)shown++;
+ });
+ document.getElementById('empty').style.display=shown?'none':'block';
+}
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>choose(btn.dataset.filter)));
+document.getElementById('searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')filterCards()});
+</script>
+</body>
+</html>
